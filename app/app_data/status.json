@@ -1,0 +1,124 @@
+{
+  "advanced": true,
+  "catalog": "Công cụ",
+  "control": {
+    "@type": "type.googleapis.com/vea.api.sys.ext_app.VerticalLayout",
+    "children": [
+      {
+        "@type": "type.googleapis.com/vea.api.sys.ext_app.GridLayout",
+        "row": [
+          {
+            "children": [
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "text": "Dữ liệu tạm hệ thống"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "id": "lbLogSysSize",
+                "enabled": false,
+                "text": "0 B"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.PushButton",
+                "enabled": false,
+                "id": "btLogSysClear",
+                "text": "Xóa"
+              }
+            ]
+          },
+          {
+            "children": [
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "text": "Dữ liệu tạm sao lưu hoạt động"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "id": "lbLogAppFlowSize",
+                "enabled": false,
+                "text": "0 B"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.PushButton",
+                "enabled": false,
+                "id": "btLogAppFlowClear",
+                "text": "Xóa"
+              }
+            ]
+          },
+          {
+            "children": [
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "text": "Dữ liệu tạm giám sát trạng thái"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "id": "lbLogAppStatusSize",
+                "enabled": false,
+                "text": "0 B"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.PushButton",
+                "enabled": false,
+                "id": "btLogAppStatusClear",
+                "text": "Xóa"
+              }
+            ]
+          },
+          {
+            "children": [
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "text": "Dữ liệu tạm debug"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "id": "lbLogAppDebugSize",
+                "text": "0 B"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.PushButton",
+                "enabled": false,
+                "id": "btLogAppDebugClear",
+                "text": "Xóa"
+              }
+            ]
+          },
+          {
+            "children": [
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "enabled": false,
+                "text": "Dữ liệu sao lưu"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.Label",
+                "id": "lbLogAppRecordingSize",
+                "enabled": false,
+                "text": "0 B"
+              },
+              {
+                "@type": "type.googleapis.com/vea.api.sys.ext_app.PushButton",
+                "enabled": false,
+                "id": "btRecordingClear",
+                "text": "Xóa"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "description": "Xóa dữ liệu sao lưu, dữ liệu tạm thời",
+  "is_startup": false,
+  "pid": 19800,
+  "state": 0,
+  "title": "Xóa dữ liệu sao lưu, dữ liệu tạm thời"
+}
